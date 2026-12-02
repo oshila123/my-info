@@ -186,6 +186,23 @@ export const featuredProjects = [
     ],
     demoUrl: 'https://medcore-ozi.oshila123.workers.dev/',
   },
+  {
+    id: 'medcenter-portal',
+    title: 'MedCenter Portal — Medical Center Operations, Inventory & Clinical System',
+    category: 'Personal Project',
+    summary:
+      'Multi-center healthcare operations and clinical workflow portal supporting role-based access for Center Owners, Locum Doctors, Patients, Suppliers, and Admins. Features QR-based patient/supplier linking, timed medical history access governance, live dispensable stock tracking with bulk package conversion and prescription auto-deduction, supplier delivery approvals, Cloudinary clinical attachments, and client telemetry.',
+    tech: [
+      'React',
+      'TypeScript',
+      'Tailwind CSS',
+      'Firebase Authentication',
+      'Cloud Firestore',
+      'Cloudinary',
+      'Cloudflare Workers',
+    ],
+    demoUrl: 'https://medcenter-portal.oshila123.workers.dev/login',
+  },
 ];
 
 export const techCategories = [
