@@ -203,6 +203,23 @@ export const featuredProjects = [
     ],
     demoUrl: 'https://medcenter-portal.oshila123.workers.dev/login',
   },
+  {
+    id: 'autocare-pos-lk',
+    title: 'AutoCare POS LK — Multi-Center Vehicle Service & Inventory POS',
+    category: 'Personal Project',
+    summary:
+      'Installable Progressive Web App (PWA) POS and multi-branch inventory management system for car wash and auto service networks. Features cross-shop technical service history with privacy-masked owner verification, branch-specific quick-service pricing presets, barcode scanning and printable label generation, transactional stock auto-deduction with write-off audit logs, optional configurable Tax/VAT billing, and strict Firestore RBAC across Platform Admin, Shop Owner, and Branch Cashier roles.',
+    tech: [
+      'React',
+      'TypeScript',
+      'Tailwind CSS',
+      'PWA / Service Worker',
+      'Firebase Authentication',
+      'Cloud Firestore',
+      'Cloudflare Workers',
+    ],
+    demoUrl: 'https://autocare-pos-lk.oshila123.workers.dev/',
+  },
 ];
 
 export const techCategories = [
