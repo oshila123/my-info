@@ -208,7 +208,7 @@ export const featuredProjects = [
     title: 'AutoCare POS LK — Multi-Center Vehicle Service & Inventory POS',
     category: 'Personal Project',
     summary:
-      'Installable Progressive Web App (PWA) POS and multi-branch inventory management system for car wash and auto service networks. Features cross-shop technical service history with privacy-masked owner verification, branch-specific quick-service pricing presets, barcode scanning and printable label generation, transactional stock auto-deduction with write-off audit logs, optional configurable Tax/VAT billing, and strict Firestore RBAC across Platform Admin, Shop Owner, and Branch Cashier roles.',
+      'Installable Progressive Web App (PWA) POS and multi-branch inventory management system for car wash and auto service networks. Features cross-shop technical service history with instant vehicle lookup and ownership updates, branch-specific quick-service pricing presets, barcode scanning and printable label generation, transactional stock auto-deduction with write-off audit logs, optional configurable Tax/VAT billing, one-click WhatsApp/Email digital receipts and isolated receipt printing, and strict Firestore RBAC across Platform Admin, Shop Owner, and Branch Cashier roles.',
     tech: [
       'React',
       'TypeScript',
